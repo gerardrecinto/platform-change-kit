@@ -1,6 +1,6 @@
 # Compliance notes (read this before quoting it)
 
-This kit is a lab. It is not certified, audited or legal advice, and it has not handled real health data. What follows maps behavior in the code to the kind of safeguard a compliance team asks about, so you know what you could show them and what you could not.
+What follows maps behavior in the code to the kind of safeguard a compliance team asks about, so you know what you could show them and what you could not.
 
 | Safeguard a reviewer asks for | What this kit does | What it does not do |
 |---|---|---|
